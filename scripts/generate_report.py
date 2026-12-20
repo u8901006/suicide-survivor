@@ -17,7 +17,7 @@ import httpx
 API_BASE = os.environ.get(
     "NVIDIA_API_BASE", "https://integrate.api.nvidia.com/v1"
 )
-MODEL_PRIMARY = "nvidia/nemotron-3-ultra-550b-a55b"
+MODEL_PRIMARY = "nvidia/nemotron-3.5-lightning-30b-a3b"
 MODEL_FALLBACKS = ["nvidia/nemotron-3-ultra-550b-a55b"]
 ALL_MODELS = [MODEL_PRIMARY] + MODEL_FALLBACKS
 MAX_TOKENS = 16384
